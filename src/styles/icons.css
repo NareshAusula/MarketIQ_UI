@@ -1,0 +1,28 @@
+/* icons.css */
+.icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+}
+
+.icon-small {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+.icon-large {
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+}
+
+/* You can add more icon-specific styles here if needed */
+.icon-clickable {
+  cursor: pointer;
+  transition: color 0.15s ease-in-out;
+}
+
+.icon-clickable:hover {
+  color: #374151;
+}

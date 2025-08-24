@@ -1,0 +1,205 @@
+/* Sidebar.css */
+.sidebar {
+  background-color: #f3f4f6;
+  color: #374151;
+  transition: all 0.3s ease-in-out;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  position: relative;
+  border-right: 1px solid #e5e7eb;
+  flex-shrink: 0; /* Prevent sidebar from shrinking */
+  overflow: hidden;
+}
+
+.sidebar-open {
+  width: 16rem;
+}
+
+.sidebar-closed {
+  width: 6rem;
+}
+
+.sidebar-top {
+  flex-shrink: 0;
+  padding-top: 3.5rem; /* Add padding to avoid overlap with hamburger menu */
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.search-button {
+  padding: 0.5rem;
+  border-radius: 9999px;
+  background: #374151;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-button svg {
+  color: white;
+  width: 20px;
+  height: 20px;
+}
+
+.search-button:hover {
+  background-color: #4b5563;
+}
+
+.new-chat-container {
+  display: flex;
+}
+
+.new-chat-container-open {
+  justify-content: flex-start;
+  padding-left: 0.5rem;
+}
+
+.new-chat-container-closed {
+  justify-content: center;
+}
+
+.new-chat-button {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+}
+
+.new-chat-button-open {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.new-chat-button-closed {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.new-chat-button-closed:hover {
+  background-color: #d1d5db;
+}
+
+.new-chat-button svg {
+  width: 20px;
+  height: 20px;
+}
+
+.new-chat-text {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.sidebar-middle {
+  flex: 1;
+  margin-top: 2rem;
+  padding: 0 0.5rem;
+  overflow-y: auto; /* Allow scrolling only in middle section if needed */
+  min-height: 0;
+}
+
+.recent-title {
+  padding: 0 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 1rem;
+  margin-top: 0;
+}
+
+.sign-in-card {
+  padding: 1rem;
+  background-color: #e5e7eb;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.sign-in-title {
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+}
+
+.sign-in-description {
+  margin: 0 0 1rem 0;
+  color: #6b7280;
+}
+
+.sign-in-button {
+  background-color: #3b82f6;
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+  width: 100%;
+}
+
+.sign-in-button:hover {
+  background-color: #2563eb;
+}
+
+.sidebar-bottom {
+  flex-shrink: 0;
+  margin-bottom: 1rem;
+  padding: 0 0.5rem;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+  font-size: 0.875rem;
+}
+
+.nav-link:hover {
+  background-color: #e5e7eb;
+}
+
+.nav-link-closed {
+  justify-content: center;
+  gap: 0;
+}
+
+.nav-link svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sidebar-open {
+    width: 18rem;
+    position: absolute;
+    z-index: 1000;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  }
+}
